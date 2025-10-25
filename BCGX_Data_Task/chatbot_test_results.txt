@@ -1,0 +1,14 @@
+Query: What is the total revenue for Microsoft in 2025?
+Response: The total revenue for Microsoft in 2025 is $245,122 million.
+
+Query: How has net income changed for Tesla from 2023 to 2024?
+Response: The net income for Tesla decreased by 52.72% from 2023 to 2024.
+
+Query: What are the total assets for Apple in 2024?
+Response: The total assets for Apple in 2024 are $364,980 million.
+
+Query: What is the cash flow from operating activities for Tesla in 2023?
+Response: The cash flow from operating activities for Tesla in 2023 is $13,256 million.
+
+Query: What is the revenue growth for Apple in 2024?
+Response: The revenue for Apple increased by 2.02% from 2023 to 2024.
